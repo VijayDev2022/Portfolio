@@ -1,1 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vijayasekar K – Senior Full Stack Developer</title>
+<meta name="claude:search" content="Professional portfolio and online resume for Vijayasekar K, a senior full stack developer in Salem, Tamil Nadu. Two-column layout with a profile sidebar, work history timeline, skills, projects and education. Covers PHP, Laravel, Node.js, Python, Angular and React.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --ink:#1b2430; --muted:#5b6675; --line:#dde2e8;
+  --navy:#1f3a5f; --accent:#2a7f8e; --side:#1f3a5f; --side-ink:#eef3f9; --side-muted:#b4c3d6;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10161f; --surface:#182130; --ink:#e7ecf3; --muted:#9aa7b8; --line:#283345;
+    --navy:#8fb2e0; --accent:#5cbccb; --side:#0b1018; --side-ink:#e7ecf3; --side-muted:#9aa7b8;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10161f; --surface:#182130; --ink:#e7ecf3; --muted:#9aa7b8; --line:#283345;
+  --navy:#8fb2e0; --accent:#5cbccb; --side:#0b1018; --side-ink:#e7ecf3; --side-muted:#9aa7b8;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;margin:0;line-height:1.2}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.layout{display:grid;grid-template-columns:320px 1fr;min-height:100vh}
+aside{background:var(--side);color:var(--side-ink);padding:48px 32px;position:sticky;top:0;align-self:start;height:100vh;overflow:auto}
+aside h1{font-size:2rem;font-weight:700}
+aside .role{margin:8px 0 0;color:var(--side-muted)}
+aside .loc{margin:2px 0 0;color:var(--side-muted);font-size:.95rem}
+aside hr{border:0;border-top:1px solid rgba(255,255,255,.18);margin:28px 0}
+aside dl{margin:0;display:grid;gap:14px;font-size:.98rem}
+aside dt{color:var(--side-muted);font-size:.85rem}
+aside dd{margin:0;word-break:break-word}
+aside a{color:var(--side-ink)}
+aside nav{display:grid;gap:8px}
+aside nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;width:max-content}
+aside nav a:hover{border-bottom-color:var(--side-ink)}
+aside button{margin-top:24px;font:inherit;font-size:.9rem;background:none;color:var(--side-ink);border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:6px 12px;cursor:pointer}
+main{padding:56px 56px 40px;max-width:860px}
+section{margin-bottom:56px}
+h2{font-size:1.5rem;color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--navy);margin-bottom:24px}
+.summary{font-size:1.15rem;max-width:68ch;margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-top:28px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
+.stat b{display:block;font-family:"Source Serif 4",serif;font-size:1.6rem;color:var(--navy)}
+.stat span{color:var(--muted);font-size:.95rem}
+.timeline{position:relative;margin:0;padding:0 0 0 28px;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding-bottom:32px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+.timeline h3{font-size:1.2rem}
+.timeline .meta{color:var(--muted);font-size:.95rem;margin:2px 0 10px}
+.timeline ul{margin:0;padding-left:1.1em;max-width:68ch}
+.timeline ul li{padding:0;margin:4px 0}
+.timeline ul li::before{display:none}
+.skills{display:grid;gap:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+.skills div{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:14px 20px;border-top:1px solid var(--line)}
+.skills div:first-child{border-top:0}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+.intro{color:var(--muted);max-width:68ch;margin:0 0 24px}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.projects li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.projects h3{font-size:1.15rem}
+.projects h3 a{color:var(--navy);text-decoration:none}
+.projects h3 a:hover{text-decoration:underline}
+.projects p{margin:0;font-size:1rem}
+.projects .url{color:var(--muted);font-size:.9rem;word-break:break-all}
+.projects .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.projects .stack em{font-style:normal;font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:1px 10px;color:var(--muted)}
+h3.sub{font-size:1.2rem;margin:36px 0 14px;color:var(--navy)}
+.projects.plain li{padding:12px 16px;gap:2px}
+.projects.plain span{color:var(--muted);font-size:.95rem}
+footer{color:var(--muted);font-size:.9rem;padding-top:16px;border-top:1px solid var(--line)}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  aside{position:static;height:auto;padding:32px 24px}
+  aside nav{display:none}
+  main{padding:32px 24px}
+  .skills div{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{aside button,aside nav{display:none}aside{position:static;height:auto}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <h1>Vijayasekar K</h1>
+  <p class="role">Senior Full Stack Developer</p>
+  <p class="loc">Salem, Tamil Nadu, India</p>
+  <hr>
+  <dl>
+    <div><dt>Email</dt><dd><a href="mailto:kvijayasekar11@gmail.com">kvijayasekar11@gmail.com</a></dd></div>
+    <div><dt>Phone</dt><dd><a href="tel:+918148958700">+91 8148958700</a></dd></div>
+    <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/vijayasekar-k">linkedin.com/in/vijayasekar-k</a></dd></div>
+    <div><dt>Portfolio</dt><dd><a href="https://vijaydev2022.github.io/Portfolio">vijaydev2022.github.io/Portfolio</a></dd></div>
+  </dl>
+  <hr>
+  <nav aria-label="Sections">
+    <a href="#summary">Summary</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+  </nav>
+  <!-- <button id="theme" type="button" aria-label="Switch colour theme">Switch theme</button> -->
+</aside>
 
+<main>
+<section id="summary">
+  <h2>Summary</h2>
+  <p class="summary">Senior Full Stack Developer with 10 years of experience in web and software development, including 8 years in full stack roles across PHP, Python and JavaScript. I design and deliver scalable web applications, e-commerce platforms, REST APIs and optimised database architectures. I mentor developers, enforce secure coding and code review standards, and deliver end to end through Agile and CI/CD practices.</p>
+  <div class="stats">
+    <div class="stat"><b>10 years</b><span>web and software development</span></div>
+    <div class="stat"><b>8 years</b><span>full stack roles</span></div>
+    <div class="stat"><b>6 roles</b><span>since March 2015</span></div>
+    <div class="stat"><b>MCA</b><span>Periyar University</span></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ol class="timeline">
+    <li>
+      <h3>Freelance Laravel Developer</h3>
+      <p class="meta">Self-employed, client projects · May 2026 to present</p>
+      <ul>
+        <li>Build and customise client web applications in PHP and Laravel from their business requirements.</li>
+        <li>Implement backend modules and MySQL data management, with debugging and performance improvements.</li>
+        <li>Manage delivery and technical support directly with clients.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Software Developer</h3>
+      <p class="meta">Braintree Infotech, Chennai · Aug 2025 to Apr 2026</p>
+      <ul>
+        <li>Architected reusable code frameworks that improved maintainability and sped up development.</li>
+        <li>Designed and optimised relational database structures for e-commerce platforms.</li>
+        <li>Built and extended scalable PHP applications as business needs grew.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Software Team Lead</h3>
+      <p class="meta">Agna Business Applications Pvt Ltd, Coimbatore · Aug 2021 to Feb 2025</p>
+      <ul>
+        <li>Led a team delivering full stack enterprise applications with Laravel, Node.js, Python, Angular, React and Vue.</li>
+        <li>Built backend services and REST APIs covering authentication, business logic and data access.</li>
+        <li>Designed schemas in MySQL, PostgreSQL and MongoDB and optimised queries.</li>
+        <li>Integrated Stripe and Razorpay payments into PHP and Node.js backends.</li>
+        <li>Ran code reviews and coached the team on standards and Agile delivery.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Senior WordPress Developer</h3>
+      <p class="meta">SportingIndia Pvt Ltd, Coimbatore · Aug 2020 to Feb 2021</p>
+      <ul>
+        <li>Developed custom WordPress themes and responsive, mobile-friendly websites.</li>
+        <li>Built Laravel web applications and integrated third-party APIs.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Software and Web Developer</h3>
+      <p class="meta">Colorwhistle, Coimbatore · Nov 2018 to Apr 2020</p>
+      <ul>
+        <li>Developed custom WordPress plugins and PHP applications for clients.</li>
+        <li>Built responsive web applications with React.js and CodeIgniter.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>PHP Developer</h3>
+      <p class="meta">Shamlatech Solutions, Coimbatore · Mar 2015 to Sep 2018</p>
+      <ul>
+        <li>Developed dynamic web applications in PHP and CodeIgniter.</li>
+        <li>Built responsive HTML5 websites on CMS platforms and delivered e-commerce solutions for several clients.</li>
+      </ul>
+    </li>
+  </ol>
+</section>
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd>PHP, JavaScript, Python</dd></div>
+    <div><dt>Frontend</dt><dd>Angular, React.js, Vue.js, HTML5, CSS3, Bootstrap, responsive web design</dd></div>
+    <div><dt>Backend</dt><dd>Laravel, CodeIgniter, Node.js, Django, RESTful APIs, third-party API and payment gateway integration</dd></div>
+    <div><dt>CMS</dt><dd>WordPress custom theme and plugin development</dd></div>
+    <div><dt>Databases</dt><dd>MySQL, PostgreSQL, Microsoft SQL Server, MongoDB, Firebase</dd></div>
+    <div><dt>Cloud and DevOps</dt><dd>AWS, Docker, CI/CD</dd></div>
+    <div><dt>Tools and process</dt><dd>Git, Bitbucket, VS Code, Agile, SDLC</dd></div>
+  </dl>
+</section>
+
+<section id="projects">
+  <h2>Key projects</h2>
+  <p class="intro">Live client sites across e-commerce, corporate and association platforms, plus enterprise systems built with Laravel.</p>
+  <ul class="projects">
+    <li><h3><a href="https://smedealz.com/" target="_blank" rel="noopener">SME Dealz</a></h3><span class="url">smedealz.com</span><p>A marketplace for buying and selling products and businesses, with an integrated Razorpay checkout.</p><div class="stack"><em>AngularJS</em><em>CodeIgniter</em><em>MySQL</em><em>Firebase</em><em>Razorpay</em></div></li>
+    <li><h3><a href="https://www.magickwoods.com/" target="_blank" rel="noopener">Magick Woods</a></h3><span class="url">magickwoods.com</span><p>Public website paired with an admin panel for managing products and site content.</p><div class="stack"><em>React</em><em>CodeIgniter</em><em>MySQL</em><em>WordPress</em></div></li>
+    <li><h3><a href="https://agnabusinessapplications.com/" target="_blank" rel="noopener">Agna Business Applications</a></h3><span class="url">agnabusinessapplications.com</span><p>A static corporate site built for a straightforward, fast-loading company presence.</p><div class="stack"><em>HTML</em><em>CSS</em><em>JavaScript</em><em>PHP</em><em>MySQL</em></div></li>
+    <li><h3><a href="https://namboodiriscare.in/" target="_blank" rel="noopener">Namboodiris Care</a></h3><span class="url">namboodiriscare.in</span><p>Online medical shopping platform with full cart functionality and Stripe checkout.</p><div class="stack"><em>WordPress</em><em>MySQL</em><em>Stripe</em></div></li>
+    <li><h3><a href="https://khokhofederation.in/" target="_blank" rel="noopener">Kho Kho Federation</a></h3><span class="url">khokhofederation.in</span><p>Website supporting activity and content management for a national sports federation.</p><div class="stack"><em>WordPress</em><em>Laravel</em><em>MySQL</em></div></li>
+    <li><h3><a href="http://www.indoshellcast.com/" target="_blank" rel="noopener">Indo Shellcast</a></h3><span class="url">indoshellcast.com</span><p>Corporate website presenting an industrial manufacturing business.</p><div class="stack"><em>WordPress</em><em>MySQL</em></div></li>
+    <li><h3><a href="https://crownhairtransplant.com/" target="_blank" rel="noopener">Crown Hair Transplant</a></h3><span class="url">crownhairtransplant.com</span><p>Corporate website for a healthcare provider’s clinical services.</p><div class="stack"><em>WordPress</em><em>MySQL</em></div></li>
+    <li><h3><a href="http://www.premiergrass.com.au/" target="_blank" rel="noopener">Premier Grass</a></h3><span class="url">premiergrass.com.au</span><p>Business website built to establish brand presence for an Australian supplier.</p><div class="stack"><em>WordPress</em><em>MySQL</em></div></li>
+    <li><h3><a href="https://www.asiantennis.com/" target="_blank" rel="noopener">Asian Tennis Federation</a></h3><span class="url">asiantennis.com</span><p>Website for managing a sports association’s public presence and operations.</p><div class="stack"><em>WordPress</em><em>MySQL</em></div></li>
+    <li><h3><a href="https://prod-supplier.mydd.app/falcon/" target="_blank" rel="noopener">Falcon Supplier Portal</a></h3><span class="url">prod-supplier.mydd.app/falcon</span><p>Online ordering platform for suppliers, with cart and Stripe payment handling.</p><div class="stack"><em>PHP</em><em>MySQL</em><em>Stripe</em></div></li>
+    <li><h3><a href="https://www.purecolondon.co.uk/" target="_blank" rel="noopener">Pure Colon London</a></h3><span class="url">purecolondon.co.uk</span><p>Customer-facing e-commerce site with a full checkout and payment flow.</p><div class="stack"><em>PHP</em><em>MySQL</em><em>Stripe</em></div></li>
+    <li><h3><a href="https://dsdistribution.uk/" target="_blank" rel="noopener">DS Distribution</a></h3><span class="url">dsdistribution.uk</span><p>Online ordering platform for a retail and catering supply business.</p><div class="stack"><em>PHP</em><em>MySQL</em><em>Stripe</em></div></li>
+  </ul>
+  <h3 class="sub">Enterprise systems</h3>
+  <ul class="projects plain">
+    <li><strong>Enterprise Management System</strong><span>Laravel</span></li>
+    <li><strong>HR Management System</strong><span>Laravel</span></li>
+    <li><strong>Performance Management System</strong><span>Laravel, Angular</span></li>
+    <li><strong>Logistics Management System</strong><span>Laravel, Angular</span></li>
+    <li><strong>Point of Sale software</strong><span>Laravel, React.js</span></li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <p><strong>Master of Computer Applications (MCA)</strong><br>Periyar University, Salem, Tamil Nadu · 2010 to 2012</p>
+</section>
+
+<footer>© 2026 Vijayasekar K</footer>
+</main>
+</div>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('theme');
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
